@@ -1,0 +1,6 @@
+{
+  "name": "PactSync Phase 1 Workbench",
+  "description": "Offline-first, peer-synced group brainstorming and task accountability architecture workbench with live HLC sync simulator and Flutter/Drift Phase 1 source explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
